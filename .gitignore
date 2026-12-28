@@ -1,0 +1,4 @@
+/target
+/File Shuttle.app/
+/.shuttle-build.*/
+.DS_Store
